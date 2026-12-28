@@ -37,6 +37,8 @@ settings:
     --p-spacing: calc(var(--p-spacing-old) * var(--rendered-block-link-suggestions-margin, 20) / 100);
 
     & mjx-container[display="true"],
+    > ul,
+    > ol,
     > pre,
     > .callout,
     > blockquote {
